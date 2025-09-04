@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "434904531512",
+    "project_id": "my-firebase-project-a45ca",
+    "storage_bucket": "my-firebase-project-a45ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434904531512:android:6000d0e0e8a31e5c9f9ccd",
+        "android_client_info": {
+          "package_name": "com.example.myfleet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCb1M72c6VZYr3GvReLJJ0TgSNrcz0iSu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
